@@ -39,9 +39,9 @@ function M.get(p, opts)
 		Todo = { fg = p.bg, bg = p.blue, bold = true },
 
 		["@variable"] = { fg = p.fg },
-		["@variable.builtin"] = { fg = p.blue },
-		["@variable.parameter"] = { fg = p.fg },
-		["@variable.parameter.builtin"] = { fg = p.blue },
+		["@variable.builtin"] = { fg = p.blue, italic = true },
+		["@variable.parameter"] = { fg = p.param, italic = true },
+		["@variable.parameter.builtin"] = { fg = p.blue, italic = true },
 		["@variable.member"] = { fg = p.navy },
 		["@property"] = { fg = p.navy },
 
@@ -75,11 +75,11 @@ function M.get(p, opts)
 		["@attribute"] = { fg = p.orange },
 		["@attribute.builtin"] = { fg = p.orange },
 
-		["@function"] = "Function",
+		["@function"] = { fg = p.teal, bold = true },
 		["@function.builtin"] = { fg = p.teal },
 		["@function.call"] = "Function",
 		["@function.macro"] = "Macro",
-		["@function.method"] = "Function",
+		["@function.method"] = { fg = p.teal, bold = true },
 		["@function.method.call"] = "Function",
 		["@constructor"] = { fg = p.plum },
 
@@ -137,7 +137,7 @@ function M.get(p, opts)
 		["@diff.minus"] = "Removed",
 		["@diff.delta"] = "Changed",
 
-		["@tag"] = { fg = p.blue },
+		["@tag"] = { fg = p.teal },
 		["@tag.builtin"] = { fg = p.blue },
 		["@tag.attribute"] = { fg = p.navy },
 		["@tag.delimiter"] = { fg = p.muted },

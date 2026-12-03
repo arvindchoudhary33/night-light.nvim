@@ -87,6 +87,14 @@ Keywords are coloured by what they do, so the shape of a function shows at a gla
 | Violet     | type operators: `new` `typeof` `instanceof` `keyof` `satisfies` `as`       |
 | Pale blue  | modules and modifiers: `import` `export` `from` `public` `private` `readonly` |
 
+Also for easier reading:
+
+- function and method **definitions are bold**, calls are not
+- parameters are *italic* in a warm tint of the text colour
+- `this`, `self` and `super` are *italic* blue
+- JSX components share the function colour; HTML tags stay blue
+- inline diagnostics sit on a soft tint of their colour
+
 ## Palette
 
 | Role                | Night Light | Night Light Dark | Night Light Ink |

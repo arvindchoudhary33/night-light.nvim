@@ -22,6 +22,7 @@ M.light = {
 	orange = "#8a3d00",
 	plum = "#723a93",
 	rose = "#9c1f66",
+	param = "#522c0d",
 	red = "#a51f18",
 
 	search_fg = "#1a1a1a",
@@ -100,6 +101,7 @@ M.dark = {
 	orange = "#eda672",
 	plum = "#c4a4ea",
 	rose = "#e590b8",
+	param = "#e5be9c",
 	red = "#f08a80",
 
 	search_fg = "#161513",
@@ -177,6 +179,7 @@ M.ink = {
 	orange = "#eba77e",
 	plum = "#c7a8e8",
 	rose = "#e79ec0",
+	param = "#e7c2a5",
 	red = "#eb8a8a",
 
 	search_fg = "#171824",

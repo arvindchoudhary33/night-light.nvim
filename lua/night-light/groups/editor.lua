@@ -1,3 +1,5 @@
+local blend = require("night-light.util").blend
+
 local M = {}
 
 function M.get(p, opts)
@@ -106,6 +108,11 @@ function M.get(p, opts)
 		DiagnosticUnderlineInfo = { undercurl = true, sp = p.blue },
 		DiagnosticUnderlineHint = { undercurl = true, sp = p.teal },
 		DiagnosticUnderlineOk = { undercurl = true, sp = p.green },
+		DiagnosticVirtualTextError = { fg = p.red, bg = blend(p.red, p.bg, 0.1) },
+		DiagnosticVirtualTextWarn = { fg = p.amber, bg = blend(p.amber, p.bg, 0.1) },
+		DiagnosticVirtualTextInfo = { fg = p.blue, bg = blend(p.blue, p.bg, 0.1) },
+		DiagnosticVirtualTextHint = { fg = p.teal, bg = blend(p.teal, p.bg, 0.1) },
+		DiagnosticVirtualTextOk = { fg = p.green, bg = blend(p.green, p.bg, 0.1) },
 		DiagnosticUnnecessary = { fg = p.subtle },
 		DiagnosticDeprecated = { strikethrough = true },
 	}

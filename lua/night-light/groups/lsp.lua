@@ -29,6 +29,8 @@ function M.get(p, _)
 		["@lsp.type.typeParameter"] = "Type",
 		["@lsp.type.variable"] = {},
 		["@lsp.mod.deprecated"] = { strikethrough = true },
+		["@lsp.typemod.function.declaration"] = "@function",
+		["@lsp.typemod.method.declaration"] = "@function.method",
 		["@lsp.typemod.function.defaultLibrary"] = "@function.builtin",
 		["@lsp.typemod.variable.defaultLibrary"] = "@variable.builtin",
 		["@lsp.typemod.variable.readonly"] = {},
