@@ -1,0 +1,43 @@
+*night-light.txt*  Black and blue ink on beige paper
+
+==============================================================================
+CONTENTS                                                 *night-light*
+
+  1. Usage ............................ |night-light-usage|
+  2. Options .......................... |night-light-options|
+
+==============================================================================
+1. USAGE                                                 *night-light-usage*
+
+>lua
+  require("night-light").setup()
+  vim.cmd.colorscheme("night-light")
+<
+
+The lualine theme is picked up by `theme = "auto"`, or set it by name:
+>lua
+  require("lualine").setup({ options = { theme = "night-light" } })
+<
+
+==============================================================================
+2. OPTIONS                                               *night-light-options*
+
+transparent      (default: false)
+  Leave the editor background to the terminal.
+
+dark_sidebar     (default: true)
+  Dark neo-tree and nvim-tree. `false` keeps them on paper.
+
+italic_comments  (default: true)
+  Italic comments.
+
+terminal_colors  (default: true)
+  Set the 16 |terminal| colours.
+
+on_colors        (default: noop)
+  `function(colors)`: change the palette before it is used.
+
+on_highlights    (default: noop)
+  `function(highlights, colors)`: change or add highlight groups.
+
+vim:tw=78:ts=8:ft=help:norl:
