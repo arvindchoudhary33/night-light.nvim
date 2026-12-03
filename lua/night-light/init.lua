@@ -6,18 +6,21 @@ function M.setup(opts)
 	config.setup(opts)
 end
 
-function M.load()
+M.names = { light = "night-light", dark = "night-light-dark", ink = "night-light-ink" }
+
+function M.load(style)
+	style = style or "light"
 	local opts = config.options
-	local p = vim.deepcopy(require("night-light.palette"))
-	opts.on_colors(p)
-	M.colors = p
+	local p = vim.deepcopy(require("night-light.palette")[style])
+	opts.on_colors(p, style)
+	M.colors, M.style = p, style
 
 	if vim.g.colors_name then
 		vim.cmd("highlight clear")
 	end
-	vim.o.background = "light"
+	vim.o.background = style == "light" and "light" or "dark"
 	vim.o.termguicolors = true
-	vim.g.colors_name = "night-light"
+	vim.g.colors_name = M.names[style]
 
 	local highlights = require("night-light.groups").get(p, opts)
 	opts.on_highlights(highlights, p)

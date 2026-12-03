@@ -1,1 +1,1 @@
-require("night-light").load()
+require("night-light").load("light")

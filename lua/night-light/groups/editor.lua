@@ -63,7 +63,7 @@ function M.get(p, opts)
 
 		Visual = { bg = p.bg_visual },
 		VisualNOS = { bg = p.bg_visual },
-		Search = { fg = p.fg, bg = p.sidebar.amber },
+		Search = { fg = p.search_fg, bg = p.search_bg },
 		CurSearch = { fg = p.bg, bg = p.blue, bold = true },
 		IncSearch = "CurSearch",
 		Substitute = { fg = p.bg, bg = p.red },

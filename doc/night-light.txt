@@ -11,12 +11,14 @@ CONTENTS                                                 *night-light*
 
 >lua
   require("night-light").setup()
-  vim.cmd.colorscheme("night-light")
+  vim.cmd.colorscheme("night-light")       -- beige paper
+  vim.cmd.colorscheme("night-light-dark")  -- the site's dark sidebar, warmed
+  vim.cmd.colorscheme("night-light-ink")   -- cozy indigo ink
 <
 
 The lualine theme is picked up by `theme = "auto"`, or set it by name:
 >lua
-  require("lualine").setup({ options = { theme = "night-light" } })
+  require("lualine").setup({ options = { theme = "night-light-dark" } })
 <
 
 ==============================================================================
@@ -26,7 +28,7 @@ transparent      (default: false)
   Leave the editor background to the terminal.
 
 dark_sidebar     (default: true)
-  Dark neo-tree and nvim-tree. `false` keeps them on paper.
+  Set neo-tree and nvim-tree apart from the editor. `false` blends them in.
 
 italic_comments  (default: true)
   Italic comments.
@@ -35,7 +37,8 @@ terminal_colors  (default: true)
   Set the 16 |terminal| colours.
 
 on_colors        (default: noop)
-  `function(colors)`: change the palette before it is used.
+  `function(colors, style)`: change the palette before it is used.
+  `style` is "light", "dark" or "ink".
 
 on_highlights    (default: noop)
   `function(highlights, colors)`: change or add highlight groups.
