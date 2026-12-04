@@ -6,9 +6,8 @@ The default look of [amlp33.xyz](https://amlp33.xyz) for Neovim: black and blue 
 | ---------------- | ------------------------------- | ------------------------------------------------ |
 | Night Light      | `:colorscheme night-light`      | beige paper, dark sidebar                        |
 | Night Light Dark | `:colorscheme night-light-dark` | the site's terminal sidebar, warmed for coding   |
-| Night Light Ink  | `:colorscheme night-light-ink`  | blue ink at night, lit by a warm lamp            |
 
-Full Tree-sitter, LSP and diagnostics support. Plugins that link to Neovim's standard groups (telescope, fzf-lua, snacks, which-key, noice, flash, trouble, lazy, todo-comments, grug-far and most others) follow the theme on their own. Plugins that ship fixed colours get their own groups: neo-tree, nvim-tree, gitsigns, git-conflict, blink.cmp, nvim-cmp, mini.icons, mason, nvim-notify and rainbow-delimiters. Lualine themes for every variant are included.
+Full Tree-sitter, LSP and diagnostics support. Plugins that link to Neovim's standard groups (telescope, fzf-lua, snacks, which-key, noice, flash, trouble, lazy, todo-comments, grug-far and most others) follow the theme on their own. Plugins that ship fixed colours get their own groups: neo-tree, nvim-tree, gitsigns, git-conflict, blink.cmp, nvim-cmp, mini.icons, mason, nvim-notify and rainbow-delimiters. Lualine themes for both variants are included.
 
 ## Requirements
 
@@ -39,7 +38,7 @@ require("night-light").setup({
   dark_sidebar = true,     -- set neo-tree / nvim-tree apart from the editor; false blends them in
   italic_comments = true,
   terminal_colors = true,  -- set the 16 :terminal colours
-  on_colors = function(colors, style) end,   -- change the palette ("light", "dark" or "ink") before it is used
+  on_colors = function(colors, style) end,   -- change the palette ("light" or "dark") before it is used
   on_highlights = function(hl, colors) end,  -- change or add highlight groups
 })
 ```
@@ -54,7 +53,7 @@ end
 
 ## obsidian.nvim
 
-obsidian.nvim sets its own dark-theme colours whatever the colorscheme. They already suit Night Light Dark and Night Light Ink. For Night Light, give it these:
+obsidian.nvim sets its own dark-theme colours whatever the colorscheme. They already suit Night Light Dark. For Night Light, give it these:
 
 ```lua
 ui = {
@@ -97,22 +96,22 @@ Also for easier reading:
 
 ## Palette
 
-| Role                | Night Light | Night Light Dark | Night Light Ink |
-| ------------------- | ----------- | ---------------- | --------------- |
-| Background          | `#f5e4ad`   | `#161513`        | `#171824`       |
-| Background, raised  | `#ebd89d`   | `#1f1d1b`        | `#1f2030`       |
-| Text                | `#1a1a1a`   | `#dcd5c6`        | `#e3dccb`       |
-| Comments            | `#57585e`   | `#9e988c`        | `#9092ac`       |
-| Keywords            | `#1f3fbf`   | `#8199f0`        | `#8aa0f0`       |
-| Control flow        | `#9c1f66`   | `#e590b8`        | `#e79ec0`       |
-| Properties, folders | `#2a4a9a`   | `#adb8e6`        | `#b5c0ee`       |
-| Functions           | `#0b5e66`   | `#6dc9cf`        | `#8fd0d0`       |
-| Strings             | `#33601a`   | `#94d49a`        | `#a8c99a`       |
-| Numbers, constants  | `#7a4f00`   | `#e5c07b`        | `#f0c27f`       |
-| Types               | `#723a93`   | `#c4a4ea`        | `#c7a8e8`       |
-| Escapes, macros     | `#8a3d00`   | `#eda672`        | `#eba77e`       |
-| Errors              | `#a51f18`   | `#f08a80`        | `#eb8a8a`       |
-| Sidebar             | `#111213`   | `#1e1c1a`        | `#12131c`       |
-| Sidebar folders     | `#7a96ff`   | `#8199f0`        | `#8aa0f0`       |
+| Role                | Night Light | Night Light Dark |
+| ------------------- | ----------- | ---------------- |
+| Background          | `#f5e4ad`   | `#161513`        |
+| Background, raised  | `#ebd89d`   | `#1f1d1b`        |
+| Text                | `#1a1a1a`   | `#dcd5c6`        |
+| Comments            | `#57585e`   | `#9e988c`        |
+| Keywords            | `#1f3fbf`   | `#8199f0`        |
+| Control flow        | `#9c1f66`   | `#e590b8`        |
+| Properties, folders | `#2a4a9a`   | `#adb8e6`        |
+| Functions           | `#0b5e66`   | `#6dc9cf`        |
+| Strings             | `#33601a`   | `#94d49a`        |
+| Numbers, constants  | `#7a4f00`   | `#e5c07b`        |
+| Types               | `#723a93`   | `#c4a4ea`        |
+| Escapes, macros     | `#8a3d00`   | `#eda672`        |
+| Errors              | `#a51f18`   | `#f08a80`        |
+| Sidebar             | `#111213`   | `#1e1c1a`        |
+| Sidebar folders     | `#7a96ff`   | `#8199f0`        |
 
-In every variant every code colour reads at WCAG AA (4.5:1) or better on the background, the cursor line and highlighted words.
+In both variants every code colour reads at WCAG AA (4.5:1) or better on the background, the cursor line and highlighted words.

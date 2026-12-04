@@ -13,7 +13,6 @@ CONTENTS                                                 *night-light*
   require("night-light").setup()
   vim.cmd.colorscheme("night-light")       -- beige paper
   vim.cmd.colorscheme("night-light-dark")  -- the site's dark sidebar, warmed
-  vim.cmd.colorscheme("night-light-ink")   -- cozy indigo ink
 <
 
 The lualine theme is picked up by `theme = "auto"`, or set it by name:
@@ -38,7 +37,7 @@ terminal_colors  (default: true)
 
 on_colors        (default: noop)
   `function(colors, style)`: change the palette before it is used.
-  `style` is "light", "dark" or "ink".
+  `style` is "light" or "dark".
 
 on_highlights    (default: noop)
   `function(highlights, colors)`: change or add highlight groups.
