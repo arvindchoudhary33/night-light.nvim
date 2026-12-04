@@ -25,7 +25,7 @@ scripts/swatches.lua        builds the README colour swatches in assets/swatches
 ## Rules
 
 1. **Use palette names, not hex codes.** Write `fg = p.blue`, never `fg = "#1f3fbf"`. Every colour lives in `palette.lua`, so all themes stay in sync.
-2. **Every change must work in all three themes.** Try it with `night-light`, `night-light-dark` and `night-light-hard`.
+2. **Every change must work in all three themes.** Try it with `night-light`, `night-light-dark` and `night-light-soft`.
 3. **Text must stay readable.** Code colours need a contrast of at least 4.5:1 on the background, the cursor line and highlighted words. `scripts/check.lua` checks this for you.
 4. **Get highlight group names from the plugin's source code.** Search the plugin for `nvim_set_hl` or `hi default`, and copy the exact names. Do not guess them.
 5. **Only add groups that need it.** If a plugin already links its groups to standard ones like `Normal`, `Comment` or `Search`, it follows the theme by itself. Only add groups for plugins that ship fixed colours or look wrong.

@@ -6,9 +6,9 @@ function M.setup(opts)
 	config.setup(opts)
 end
 
-M.names = { light = "night-light", dark = "night-light-dark", hard = "night-light-hard" }
+M.names = { light = "night-light", dark = "night-light-dark", soft = "night-light-soft" }
 
-local backgrounds = { light = "light", dark = "dark", hard = "dark" }
+local backgrounds = { light = "light", dark = "dark", soft = "dark" }
 
 function M.load(style)
 	style = style or "light"
