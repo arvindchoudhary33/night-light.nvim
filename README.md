@@ -6,6 +6,8 @@ A Neovim colorscheme based on the default look of [amlp33.xyz](https://amlp33.xy
 
 ![Night Light](assets/light.png)
 
+![Night Light Dark](assets/dark.png)
+
 ![Night Light Soft](assets/soft.png)
 
 ## Themes
