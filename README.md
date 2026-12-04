@@ -82,34 +82,38 @@ Completion menu, light and dark:
 
 ## Colours
 
+![Night Light palette](assets/palette-light.png)
+
+![Night Light Dark palette](assets/palette-dark.png)
+
 ### Base
 
-| Used for | Night Light | Night Light Dark |
-| --- | --- | --- |
-| Background | ![](https://img.shields.io/badge/-%20-f5e4ad?style=flat-square) `#f5e4ad` | ![](https://img.shields.io/badge/-%20-161513?style=flat-square) `#161513` |
-| Popups, cursor line | ![](https://img.shields.io/badge/-%20-ebd89d?style=flat-square) `#ebd89d` | ![](https://img.shields.io/badge/-%20-1f1d1b?style=flat-square) `#1f1d1b` |
-| Highlighted words | ![](https://img.shields.io/badge/-%20-e5d093?style=flat-square) `#e5d093` | ![](https://img.shields.io/badge/-%20-2a2825?style=flat-square) `#2a2825` |
-| Selection | ![](https://img.shields.io/badge/-%20-cec6b0?style=flat-square) `#cec6b0` | ![](https://img.shields.io/badge/-%20-2e3244?style=flat-square) `#2e3244` |
-| Text | ![](https://img.shields.io/badge/-%20-1a1a1a?style=flat-square) `#1a1a1a` | ![](https://img.shields.io/badge/-%20-dcd5c6?style=flat-square) `#dcd5c6` |
-| Comments | ![](https://img.shields.io/badge/-%20-57585e?style=flat-square) `#57585e` | ![](https://img.shields.io/badge/-%20-9e988c?style=flat-square) `#9e988c` |
-| Line numbers, hints | ![](https://img.shields.io/badge/-%20-8f8160?style=flat-square) `#8f8160` | ![](https://img.shields.io/badge/-%20-6e6a62?style=flat-square) `#6e6a62` |
-| File tree | ![](https://img.shields.io/badge/-%20-111213?style=flat-square) `#111213` | ![](https://img.shields.io/badge/-%20-1e1c1a?style=flat-square) `#1e1c1a` |
-| Status bar | ![](https://img.shields.io/badge/-%20-ebd89d?style=flat-square) `#ebd89d` | ![](https://img.shields.io/badge/-%20-1e1c1a?style=flat-square) `#1e1c1a` |
+| Used for            | Night Light | Night Light Dark |
+| ------------------- | ----------- | ---------------- |
+| Background          | `#f5e4ad`   | `#161513`        |
+| Popups, cursor line | `#ebd89d`   | `#1f1d1b`        |
+| Highlighted words   | `#e5d093`   | `#2a2825`        |
+| Selection           | `#cec6b0`   | `#2e3244`        |
+| Text                | `#1a1a1a`   | `#dcd5c6`        |
+| Comments            | `#57585e`   | `#9e988c`        |
+| Line numbers, hints | `#8f8160`   | `#6e6a62`        |
+| File tree           | `#111213`   | `#1e1c1a`        |
+| Status bar          | `#ebd89d`   | `#1e1c1a`        |
 
 ### Code
 
-| Used for | Night Light | Night Light Dark |
-| --- | --- | --- |
-| Declarations: `const` `function` `class` | ![](https://img.shields.io/badge/-%20-1f3fbf?style=flat-square) `#1f3fbf` | ![](https://img.shields.io/badge/-%20-8199f0?style=flat-square) `#8199f0` |
-| Control flow: `if` `for` `return` | ![](https://img.shields.io/badge/-%20-9c1f66?style=flat-square) `#9c1f66` | ![](https://img.shields.io/badge/-%20-e590b8?style=flat-square) `#e590b8` |
-| Error paths: `try` `catch` `throw`, errors | ![](https://img.shields.io/badge/-%20-a51f18?style=flat-square) `#a51f18` | ![](https://img.shields.io/badge/-%20-f08a80?style=flat-square) `#f08a80` |
-| Async: `async` `await`; escapes | ![](https://img.shields.io/badge/-%20-8a3d00?style=flat-square) `#8a3d00` | ![](https://img.shields.io/badge/-%20-eda672?style=flat-square) `#eda672` |
-| Types, type operators: `new` `typeof` | ![](https://img.shields.io/badge/-%20-723a93?style=flat-square) `#723a93` | ![](https://img.shields.io/badge/-%20-c4a4ea?style=flat-square) `#c4a4ea` |
-| Imports, modifiers, properties, folders | ![](https://img.shields.io/badge/-%20-2a4a9a?style=flat-square) `#2a4a9a` | ![](https://img.shields.io/badge/-%20-adb8e6?style=flat-square) `#adb8e6` |
-| Functions, JSX components | ![](https://img.shields.io/badge/-%20-0b5e66?style=flat-square) `#0b5e66` | ![](https://img.shields.io/badge/-%20-6dc9cf?style=flat-square) `#6dc9cf` |
-| Strings | ![](https://img.shields.io/badge/-%20-33601a?style=flat-square) `#33601a` | ![](https://img.shields.io/badge/-%20-94d49a?style=flat-square) `#94d49a` |
-| Numbers, constants, warnings | ![](https://img.shields.io/badge/-%20-7a4f00?style=flat-square) `#7a4f00` | ![](https://img.shields.io/badge/-%20-e5c07b?style=flat-square) `#e5c07b` |
-| Parameters (italic) | ![](https://img.shields.io/badge/-%20-522c0d?style=flat-square) `#522c0d` | ![](https://img.shields.io/badge/-%20-e5be9c?style=flat-square) `#e5be9c` |
+| Used for                                   | Night Light | Night Light Dark |
+| ------------------------------------------ | ----------- | ---------------- |
+| Declarations: `const` `function` `class`   | `#1f3fbf`   | `#8199f0`        |
+| Control flow: `if` `for` `return`          | `#9c1f66`   | `#e590b8`        |
+| Error paths: `try` `catch` `throw`, errors | `#a51f18`   | `#f08a80`        |
+| Async: `async` `await`; escapes            | `#8a3d00`   | `#eda672`        |
+| Types, type operators: `new` `typeof`      | `#723a93`   | `#c4a4ea`        |
+| Imports, modifiers, properties, folders    | `#2a4a9a`   | `#adb8e6`        |
+| Functions, JSX components                  | `#0b5e66`   | `#6dc9cf`        |
+| Strings                                    | `#33601a`   | `#94d49a`        |
+| Numbers, constants, warnings               | `#7a4f00`   | `#e5c07b`        |
+| Parameters (italic)                        | `#522c0d`   | `#e5be9c`        |
 
 All colours live in [`lua/night-light/palette.lua`](lua/night-light/palette.lua).
 

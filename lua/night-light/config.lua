@@ -5,7 +5,7 @@ M.defaults = {
 	dark_sidebar = true,
 	italic_comments = true,
 	terminal_colors = true,
-	on_colors = function(_) end,
+	on_colors = function(_, _) end,
 	on_highlights = function(_, _) end,
 }
 
