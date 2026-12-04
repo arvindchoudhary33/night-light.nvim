@@ -2,7 +2,7 @@
 
 _Only an idiot would create a theme in these times, but here I am._
 
-A Neovim colorscheme based on the default look of [amlp33.xyz](https://amlp33.xyz): black and blue ink on beige paper, with a dark sidebar. It comes in a light and a dark version.
+A Neovim colorscheme based on the default look of [amlp33.xyz](https://amlp33.xyz): black and blue ink on beige paper, with a dark sidebar. It comes in a light version and two dark ones.
 
 ![Night Light](assets/light.png)
 
@@ -11,18 +11,19 @@ A Neovim colorscheme based on the default look of [amlp33.xyz](https://amlp33.xy
 ## Themes
 
 | Theme            | Command                         | Looks like                                   |
-| ---------------- | ------------------------------- | -------------------------------------------- |
+| ---------------- | ------------------------------- | -------------------------------------------- | ---------------- |
 | Night Light      | `:colorscheme night-light`      | beige paper, dark file tree                  |
 | Night Light Dark | `:colorscheme night-light-dark` | warm charcoal, made for long coding sessions |
+| Night Light Hard | `:colorscheme night-light-hard` | the site's terminal sidebar: near-black, bright ink |
 
 ## Facts
 
-- Two themes, one plugin, no dependencies.
+- Three themes, one plugin, no dependencies.
 - Every code colour has a contrast of at least 4.5:1 against the background, the cursor line and highlighted words. That is the WCAG AA level for normal text. Run `scripts/check.lua` to verify it.
 - Keywords are coloured by what they do: declarations, control flow, error paths and async each get their own colour.
 - Function definitions are bold. Parameters and `this` are italic.
 - About 590 highlight groups, covering the editor, Tree-sitter, LSP semantic tokens, diagnostics and the plugins listed below.
-- Ships lualine themes for both versions.
+- Ships lualine themes for all three.
 - Tested on Neovim 0.12. Needs Neovim 0.10 or newer and a terminal with true colour.
 
 ## Install
@@ -36,7 +37,7 @@ With [lazy.nvim](https://github.com/folke/lazy.nvim):
   priority = 1000,
   config = function()
     require("night-light").setup()
-    vim.cmd.colorscheme("night-light") -- or "night-light-dark"
+    vim.cmd.colorscheme("night-light") -- or "night-light-dark", "night-light-hard"
   end,
 }
 ```
@@ -78,32 +79,32 @@ end
 
 ### Base
 
-| Used for            | Night Light | Night Light Dark |
-| ------------------- | ----------- | ---------------- |
-| Background          | <img src="assets/swatches/f5e4ad.svg" width="48" height="20" align="absmiddle"> `#f5e4ad`   | <img src="assets/swatches/161513.svg" width="48" height="20" align="absmiddle"> `#161513`        |
-| Popups, cursor line | <img src="assets/swatches/ebd89d.svg" width="48" height="20" align="absmiddle"> `#ebd89d`   | <img src="assets/swatches/1f1d1b.svg" width="48" height="20" align="absmiddle"> `#1f1d1b`        |
-| Highlighted words   | <img src="assets/swatches/e5d093.svg" width="48" height="20" align="absmiddle"> `#e5d093`   | <img src="assets/swatches/2a2825.svg" width="48" height="20" align="absmiddle"> `#2a2825`        |
-| Selection           | <img src="assets/swatches/cec6b0.svg" width="48" height="20" align="absmiddle"> `#cec6b0`   | <img src="assets/swatches/2e3244.svg" width="48" height="20" align="absmiddle"> `#2e3244`        |
-| Text                | <img src="assets/swatches/1a1a1a.svg" width="48" height="20" align="absmiddle"> `#1a1a1a`   | <img src="assets/swatches/dcd5c6.svg" width="48" height="20" align="absmiddle"> `#dcd5c6`        |
-| Comments            | <img src="assets/swatches/57585e.svg" width="48" height="20" align="absmiddle"> `#57585e`   | <img src="assets/swatches/9e988c.svg" width="48" height="20" align="absmiddle"> `#9e988c`        |
-| Line numbers, hints | <img src="assets/swatches/8f8160.svg" width="48" height="20" align="absmiddle"> `#8f8160`   | <img src="assets/swatches/6e6a62.svg" width="48" height="20" align="absmiddle"> `#6e6a62`        |
-| File tree           | <img src="assets/swatches/111213.svg" width="48" height="20" align="absmiddle"> `#111213`   | <img src="assets/swatches/1e1c1a.svg" width="48" height="20" align="absmiddle"> `#1e1c1a`        |
-| Status bar          | <img src="assets/swatches/ebd89d.svg" width="48" height="20" align="absmiddle"> `#ebd89d`   | <img src="assets/swatches/1e1c1a.svg" width="48" height="20" align="absmiddle"> `#1e1c1a`        |
+| Used for            | Night Light | Night Light Dark | Night Light Hard |
+| ------------------- | ----------- | ---------------- | ---------------- |
+| Background          | <img src="assets/swatches/f5e4ad.svg" width="48" height="20" align="absmiddle"> `#f5e4ad`   | <img src="assets/swatches/161513.svg" width="48" height="20" align="absmiddle"> `#161513`        | <img src="assets/swatches/111213.svg" width="48" height="20" align="absmiddle"> `#111213` |
+| Popups, cursor line | <img src="assets/swatches/ebd89d.svg" width="48" height="20" align="absmiddle"> `#ebd89d`   | <img src="assets/swatches/1f1d1b.svg" width="48" height="20" align="absmiddle"> `#1f1d1b`        | <img src="assets/swatches/1c1d1f.svg" width="48" height="20" align="absmiddle"> `#1c1d1f` |
+| Highlighted words   | <img src="assets/swatches/e5d093.svg" width="48" height="20" align="absmiddle"> `#e5d093`   | <img src="assets/swatches/2a2825.svg" width="48" height="20" align="absmiddle"> `#2a2825`        | <img src="assets/swatches/2b2c2e.svg" width="48" height="20" align="absmiddle"> `#2b2c2e` |
+| Selection           | <img src="assets/swatches/cec6b0.svg" width="48" height="20" align="absmiddle"> `#cec6b0`   | <img src="assets/swatches/2e3244.svg" width="48" height="20" align="absmiddle"> `#2e3244`        | <img src="assets/swatches/283252.svg" width="48" height="20" align="absmiddle"> `#283252` |
+| Text                | <img src="assets/swatches/1a1a1a.svg" width="48" height="20" align="absmiddle"> `#1a1a1a`   | <img src="assets/swatches/dcd5c6.svg" width="48" height="20" align="absmiddle"> `#dcd5c6`        | <img src="assets/swatches/d0d0d0.svg" width="48" height="20" align="absmiddle"> `#d0d0d0` |
+| Comments            | <img src="assets/swatches/57585e.svg" width="48" height="20" align="absmiddle"> `#57585e`   | <img src="assets/swatches/9e988c.svg" width="48" height="20" align="absmiddle"> `#9e988c`        | <img src="assets/swatches/9a9ca1.svg" width="48" height="20" align="absmiddle"> `#9a9ca1` |
+| Line numbers, hints | <img src="assets/swatches/8f8160.svg" width="48" height="20" align="absmiddle"> `#8f8160`   | <img src="assets/swatches/6e6a62.svg" width="48" height="20" align="absmiddle"> `#6e6a62`        | <img src="assets/swatches/6c6e73.svg" width="48" height="20" align="absmiddle"> `#6c6e73` |
+| File tree           | <img src="assets/swatches/111213.svg" width="48" height="20" align="absmiddle"> `#111213`   | <img src="assets/swatches/1e1c1a.svg" width="48" height="20" align="absmiddle"> `#1e1c1a`        | <img src="assets/swatches/0b0c0d.svg" width="48" height="20" align="absmiddle"> `#0b0c0d` |
+| Status bar          | <img src="assets/swatches/ebd89d.svg" width="48" height="20" align="absmiddle"> `#ebd89d`   | <img src="assets/swatches/1e1c1a.svg" width="48" height="20" align="absmiddle"> `#1e1c1a`        | <img src="assets/swatches/1c1d1f.svg" width="48" height="20" align="absmiddle"> `#1c1d1f` |
 
 ### Code
 
-| Used for                                   | Night Light | Night Light Dark |
-| ------------------------------------------ | ----------- | ---------------- |
-| Declarations: `const` `function` `class`   | <img src="assets/swatches/1f3fbf.svg" width="48" height="20" align="absmiddle"> `#1f3fbf`   | <img src="assets/swatches/8199f0.svg" width="48" height="20" align="absmiddle"> `#8199f0`        |
-| Control flow: `if` `for` `return`          | <img src="assets/swatches/9c1f66.svg" width="48" height="20" align="absmiddle"> `#9c1f66`   | <img src="assets/swatches/e590b8.svg" width="48" height="20" align="absmiddle"> `#e590b8`        |
-| Error paths: `try` `catch` `throw`, errors | <img src="assets/swatches/a51f18.svg" width="48" height="20" align="absmiddle"> `#a51f18`   | <img src="assets/swatches/f08a80.svg" width="48" height="20" align="absmiddle"> `#f08a80`        |
-| Async: `async` `await`; escapes            | <img src="assets/swatches/8a3d00.svg" width="48" height="20" align="absmiddle"> `#8a3d00`   | <img src="assets/swatches/eda672.svg" width="48" height="20" align="absmiddle"> `#eda672`        |
-| Types, type operators: `new` `typeof`      | <img src="assets/swatches/723a93.svg" width="48" height="20" align="absmiddle"> `#723a93`   | <img src="assets/swatches/c4a4ea.svg" width="48" height="20" align="absmiddle"> `#c4a4ea`        |
-| Imports, modifiers, properties, folders    | <img src="assets/swatches/2a4a9a.svg" width="48" height="20" align="absmiddle"> `#2a4a9a`   | <img src="assets/swatches/adb8e6.svg" width="48" height="20" align="absmiddle"> `#adb8e6`        |
-| Functions, JSX components                  | <img src="assets/swatches/0b5e66.svg" width="48" height="20" align="absmiddle"> `#0b5e66`   | <img src="assets/swatches/6dc9cf.svg" width="48" height="20" align="absmiddle"> `#6dc9cf`        |
-| Strings                                    | <img src="assets/swatches/33601a.svg" width="48" height="20" align="absmiddle"> `#33601a`   | <img src="assets/swatches/94d49a.svg" width="48" height="20" align="absmiddle"> `#94d49a`        |
-| Numbers, constants, warnings               | <img src="assets/swatches/7a4f00.svg" width="48" height="20" align="absmiddle"> `#7a4f00`   | <img src="assets/swatches/e5c07b.svg" width="48" height="20" align="absmiddle"> `#e5c07b`        |
-| Parameters (italic)                        | <img src="assets/swatches/522c0d.svg" width="48" height="20" align="absmiddle"> `#522c0d`   | <img src="assets/swatches/e5be9c.svg" width="48" height="20" align="absmiddle"> `#e5be9c`        |
+| Used for                                   | Night Light | Night Light Dark | Night Light Hard |
+| ------------------------------------------ | ----------- | ---------------- | ---------------- |
+| Declarations: `const` `function` `class`   | <img src="assets/swatches/1f3fbf.svg" width="48" height="20" align="absmiddle"> `#1f3fbf`   | <img src="assets/swatches/8199f0.svg" width="48" height="20" align="absmiddle"> `#8199f0`        | <img src="assets/swatches/7a96ff.svg" width="48" height="20" align="absmiddle"> `#7a96ff` |
+| Control flow: `if` `for` `return`          | <img src="assets/swatches/9c1f66.svg" width="48" height="20" align="absmiddle"> `#9c1f66`   | <img src="assets/swatches/e590b8.svg" width="48" height="20" align="absmiddle"> `#e590b8`        | <img src="assets/swatches/f28cc2.svg" width="48" height="20" align="absmiddle"> `#f28cc2` |
+| Error paths: `try` `catch` `throw`, errors | <img src="assets/swatches/a51f18.svg" width="48" height="20" align="absmiddle"> `#a51f18`   | <img src="assets/swatches/f08a80.svg" width="48" height="20" align="absmiddle"> `#f08a80`        | <img src="assets/swatches/ff7b72.svg" width="48" height="20" align="absmiddle"> `#ff7b72` |
+| Async: `async` `await`; escapes            | <img src="assets/swatches/8a3d00.svg" width="48" height="20" align="absmiddle"> `#8a3d00`   | <img src="assets/swatches/eda672.svg" width="48" height="20" align="absmiddle"> `#eda672`        | <img src="assets/swatches/f2a46b.svg" width="48" height="20" align="absmiddle"> `#f2a46b` |
+| Types, type operators: `new` `typeof`      | <img src="assets/swatches/723a93.svg" width="48" height="20" align="absmiddle"> `#723a93`   | <img src="assets/swatches/c4a4ea.svg" width="48" height="20" align="absmiddle"> `#c4a4ea`        | <img src="assets/swatches/c6a0f6.svg" width="48" height="20" align="absmiddle"> `#c6a0f6` |
+| Imports, modifiers, properties, folders    | <img src="assets/swatches/2a4a9a.svg" width="48" height="20" align="absmiddle"> `#2a4a9a`   | <img src="assets/swatches/adb8e6.svg" width="48" height="20" align="absmiddle"> `#adb8e6`        | <img src="assets/swatches/a8b9f5.svg" width="48" height="20" align="absmiddle"> `#a8b9f5` |
+| Functions, JSX components                  | <img src="assets/swatches/0b5e66.svg" width="48" height="20" align="absmiddle"> `#0b5e66`   | <img src="assets/swatches/6dc9cf.svg" width="48" height="20" align="absmiddle"> `#6dc9cf`        | <img src="assets/swatches/56d4dd.svg" width="48" height="20" align="absmiddle"> `#56d4dd` |
+| Strings                                    | <img src="assets/swatches/33601a.svg" width="48" height="20" align="absmiddle"> `#33601a`   | <img src="assets/swatches/94d49a.svg" width="48" height="20" align="absmiddle"> `#94d49a`        | <img src="assets/swatches/7ee787.svg" width="48" height="20" align="absmiddle"> `#7ee787` |
+| Numbers, constants, warnings               | <img src="assets/swatches/7a4f00.svg" width="48" height="20" align="absmiddle"> `#7a4f00`   | <img src="assets/swatches/e5c07b.svg" width="48" height="20" align="absmiddle"> `#e5c07b`        | <img src="assets/swatches/e5c07b.svg" width="48" height="20" align="absmiddle"> `#e5c07b` |
+| Parameters (italic)                        | <img src="assets/swatches/522c0d.svg" width="48" height="20" align="absmiddle"> `#522c0d`   | <img src="assets/swatches/e5be9c.svg" width="48" height="20" align="absmiddle"> `#e5be9c`        | <img src="assets/swatches/e3c4a2.svg" width="48" height="20" align="absmiddle"> `#e3c4a2` |
 
 All colours live in [`lua/night-light/palette.lua`](lua/night-light/palette.lua).
 
@@ -138,7 +139,7 @@ These use Neovim's standard highlight groups, so they follow the theme without e
 
 ### obsidian.nvim
 
-obsidian.nvim always uses its own colours, which are made for dark themes. They suit Night Light Dark. For Night Light, add these to your obsidian.nvim config:
+obsidian.nvim always uses its own colours, which are made for dark themes. They suit Night Light Dark and Night Light Hard. For Night Light, add these to your obsidian.nvim config:
 
 ```lua
 ui = {

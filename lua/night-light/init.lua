@@ -6,7 +6,9 @@ function M.setup(opts)
 	config.setup(opts)
 end
 
-M.names = { light = "night-light", dark = "night-light-dark" }
+M.names = { light = "night-light", dark = "night-light-dark", hard = "night-light-hard" }
+
+local backgrounds = { light = "light", dark = "dark", hard = "dark" }
 
 function M.load(style)
 	style = style or "light"
@@ -18,7 +20,7 @@ function M.load(style)
 	if vim.g.colors_name then
 		vim.cmd("highlight clear")
 	end
-	vim.o.background = style
+	vim.o.background = backgrounds[style]
 	vim.o.termguicolors = true
 	vim.g.colors_name = M.names[style]
 

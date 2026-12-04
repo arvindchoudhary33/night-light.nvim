@@ -185,4 +185,95 @@ M.dark = {
 	},
 }
 
+-- Night Light Hard: the site's terminal sidebar as it is, neutral near-black with bright ink.
+M.hard = {
+	bg = "#111213",
+	bg_soft = "#1c1d1f",
+	bg_cursor = "#2b2c2e",
+	bg_visual = "#283252",
+	line = "#2b2c2e",
+	border = "#55575c",
+
+	fg = "#d0d0d0",
+	muted = "#9a9ca1",
+	subtle = "#6c6e73",
+
+	blue = "#7a96ff",
+	navy = "#a8b9f5",
+	teal = "#56d4dd",
+	green = "#7ee787",
+	amber = "#e5c07b",
+	orange = "#f2a46b",
+	plum = "#c6a0f6",
+	rose = "#f28cc2",
+	param = "#e3c4a2",
+	red = "#ff7b72",
+
+	search_fg = "#111213",
+	search_bg = "#e5c07b",
+
+	diff_add = "#17281b",
+	diff_change = "#1a1e2b",
+	diff_text = "#283252",
+	diff_delete = "#2e1a1a",
+
+	status = {
+		bg = "#1c1d1f",
+		alt = "#3a3b3d",
+		fg = "#d0d0d0",
+		muted = "#9a9ca1",
+		on_mode = "#111213",
+		normal = "#7a96ff",
+		insert = "#7ee787",
+		visual = "#e5c07b",
+		replace = "#ff7b72",
+		command = "#56d4dd",
+	},
+
+	sidebar = {
+		bg = "#0b0c0d",
+		bg_soft = "#1c1d1f",
+		cursor = "#3a3b3d",
+		line = "#2b2c2e",
+		fg = "#d0d0d0",
+		muted = "#7d7f83",
+		dir = "#7a96ff",
+		green = "#7ee787",
+		cyan = "#56d4dd",
+		amber = "#e5c07b",
+		red = "#ff7b72",
+	},
+
+	icon = {
+		azure = "#79b8ff",
+		blue = "#7a96ff",
+		cyan = "#56d4dd",
+		green = "#7ee787",
+		grey = "#9a9ca1",
+		orange = "#f2a46b",
+		purple = "#c6a0f6",
+		red = "#ff7b72",
+		yellow = "#e5c07b",
+	},
+
+	terminal = {
+		black = "#2b2c2e",
+		red = "#ff7b72",
+		green = "#7ee787",
+		yellow = "#e5c07b",
+		blue = "#7a96ff",
+		magenta = "#c6a0f6",
+		cyan = "#56d4dd",
+		white = "#d0d0d0",
+		black_bright = "#6c6e73",
+		red_bright = "#ffa198",
+		green_bright = "#aff5b4",
+		yellow_bright = "#f0d49e",
+		blue_bright = "#a8b9f5",
+		magenta_bright = "#dcc5fa",
+		cyan_bright = "#8ee4ea",
+		white_bright = "#f0f0f0",
+	},
+}
+
 return M
