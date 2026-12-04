@@ -4,7 +4,7 @@ local M = {}
 
 function M.get(p, opts)
 	local bg = opts.transparent and "NONE" or p.bg
-	local s = p.sidebar
+	local s = p.status
 
 	return {
 		Normal = { fg = p.fg, bg = bg },
@@ -36,7 +36,7 @@ function M.get(p, opts)
 		Conceal = { fg = p.muted },
 
 		StatusLine = { fg = s.fg, bg = s.bg },
-		StatusLineNC = { fg = s.muted, bg = s.bg_soft },
+		StatusLineNC = { fg = s.muted, bg = s.bg },
 		StatusLineTerm = "StatusLine",
 		StatusLineTermNC = "StatusLineNC",
 		WinBar = { fg = p.fg, bold = true },
@@ -69,7 +69,7 @@ function M.get(p, opts)
 		CurSearch = { fg = p.bg, bg = p.blue, bold = true },
 		IncSearch = "CurSearch",
 		Substitute = { fg = p.bg, bg = p.red },
-		MatchParen = { bg = p.line, bold = true },
+		MatchParen = { fg = p.orange, bg = p.bg_cursor, bold = true },
 		QuickFixLine = { bg = p.bg_visual, bold = true },
 		SnippetTabstop = { bg = p.bg_cursor },
 		SnippetTabstopActive = { bg = p.bg_visual },

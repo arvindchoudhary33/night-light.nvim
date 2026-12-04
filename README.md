@@ -7,7 +7,7 @@ The default look of [amlp33.xyz](https://amlp33.xyz) for Neovim: black and blue 
 | Night Light      | `:colorscheme night-light`      | beige paper, dark sidebar                        |
 | Night Light Dark | `:colorscheme night-light-dark` | the site's terminal sidebar, warmed for coding   |
 
-Full Tree-sitter, LSP and diagnostics support. Plugins that link to Neovim's standard groups (telescope, fzf-lua, snacks, which-key, noice, flash, trouble, lazy, todo-comments, grug-far and most others) follow the theme on their own. Plugins that ship fixed colours get their own groups: neo-tree, nvim-tree, gitsigns, git-conflict, blink.cmp, nvim-cmp, mini.icons, mason, nvim-notify and rainbow-delimiters. Lualine themes for both variants are included.
+Full Tree-sitter, LSP semantic token and diagnostics support. Plugins that link to Neovim's standard groups (trouble, which-key, noice, flash, lazy, oil, aerial, dap-ui, diffview, todo-comments, grug-far, treesitter-context and most others) follow the theme on their own. Plugins that ship their own colours get matching groups: neo-tree, nvim-tree, gitsigns (including staged hunks), git-conflict, blink.cmp, nvim-cmp, nvim-navic, snacks, telescope, fzf-lua, mini.icons, mason, neotest, hop, nvim-notify, render-markdown, lspsaga and rainbow-delimiters. Completion and breadcrumb kinds are coloured like the syntax they stand for, and search matches look the same in every picker. Lualine themes for both variants are included.
 
 ## Requirements
 
@@ -50,6 +50,10 @@ on_highlights = function(hl, c)
   hl.CursorLine = { bg = c.bg_cursor }
 end
 ```
+
+## bufferline.nvim
+
+bufferline builds its tab colours from the theme on its own and overwrites anything a colorscheme sets, so it needs no setup.
 
 ## obsidian.nvim
 

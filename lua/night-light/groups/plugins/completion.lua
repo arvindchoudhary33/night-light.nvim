@@ -1,8 +1,10 @@
--- blink.cmp and nvim-cmp
+-- blink.cmp, nvim-cmp and nvim-navic
 local M = {}
 
+local ai = { Copilot = true, Codeium = true, Supermaven = true }
+
 function M.get(p, _)
-	return {
+	local hl = {
 		BlinkCmpMenuBorder = "FloatBorder",
 		BlinkCmpDocBorder = "FloatBorder",
 		BlinkCmpSignatureHelpBorder = "FloatBorder",
@@ -17,7 +19,20 @@ function M.get(p, _)
 		CmpItemAbbrDeprecated = { fg = p.subtle, strikethrough = true },
 		CmpItemKind = { fg = p.navy },
 		CmpItemMenu = { fg = p.muted },
+
+		NavicText = { fg = p.fg },
+		NavicSeparator = { fg = p.muted },
 	}
+	for kind, color in pairs(require("night-light.kinds")(p)) do
+		hl["BlinkCmpKind" .. kind] = { fg = color }
+		hl["CmpItemKind" .. kind] = { fg = color }
+		hl["NavicIcons" .. kind] = { fg = color }
+	end
+	for kind in pairs(ai) do
+		hl["BlinkCmpKind" .. kind] = { fg = p.teal }
+		hl["CmpItemKind" .. kind] = { fg = p.teal }
+	end
+	return hl
 end
 
 return M

@@ -12,6 +12,11 @@ local modules = {
 	"plugins.mason",
 	"plugins.notify",
 	"plugins.rainbow_delimiters",
+	"plugins.pickers",
+	"plugins.neotest",
+	"plugins.motion",
+	"plugins.markdown",
+	"plugins.misc",
 }
 
 function M.get(p, opts)

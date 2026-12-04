@@ -33,6 +33,20 @@ M.light = {
 	diff_text = "#c6c0b1",
 	diff_delete = "#eac898",
 
+	-- Status bar: on paper, so diagnostics and diff counts keep their ink colours.
+	status = {
+		bg = "#ebd89d",
+		alt = "#e5d093",
+		fg = "#1a1a1a",
+		muted = "#57585e",
+		on_mode = "#f5e4ad",
+		normal = "#1f3fbf",
+		insert = "#33601a",
+		visual = "#7a4f00",
+		replace = "#a51f18",
+		command = "#0b5e66",
+	},
+
 	sidebar = {
 		bg = "#111213",
 		bg_soft = "#1c1d1f",
@@ -91,7 +105,7 @@ M.dark = {
 
 	fg = "#dcd5c6",
 	muted = "#9e988c",
-	subtle = "#5c5852",
+	subtle = "#6e6a62",
 
 	blue = "#8199f0",
 	navy = "#adb8e6",
@@ -111,6 +125,19 @@ M.dark = {
 	diff_change = "#202127",
 	diff_text = "#2e3244",
 	diff_delete = "#352522",
+
+	status = {
+		bg = "#1e1c1a",
+		alt = "#34312d",
+		fg = "#dcd5c6",
+		muted = "#9e988c",
+		on_mode = "#161513",
+		normal = "#8199f0",
+		insert = "#94d49a",
+		visual = "#e5c07b",
+		replace = "#f08a80",
+		command = "#6dc9cf",
+	},
 
 	sidebar = {
 		bg = "#1e1c1a",
@@ -147,7 +174,7 @@ M.dark = {
 		magenta = "#c4a4ea",
 		cyan = "#6dc9cf",
 		white = "#dcd5c6",
-		black_bright = "#5c5852",
+		black_bright = "#6e6a62",
 		red_bright = "#f5aaa2",
 		green_bright = "#b4e3b8",
 		yellow_bright = "#efd6a3",
