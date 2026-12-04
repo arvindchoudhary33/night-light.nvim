@@ -74,16 +74,6 @@ on_highlights = function(hl, c)
 end
 ```
 
-## Screenshots
-
-Lua in Night Light:
-
-![Lua in Night Light](assets/light-lua.png)
-
-Night Light Dark with `transparent = true`, so the terminal background shows through:
-
-![Night Light Dark with a transparent background](assets/dark-transparent.png)
-
 ## Colours
 
 ### Base
