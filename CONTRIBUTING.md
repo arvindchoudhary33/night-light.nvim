@@ -19,6 +19,7 @@ lua/night-light/
   lualine.lua               the lualine theme
 lua/lualine/themes/         lets lualine find the theme by name
 scripts/check.lua           loads both themes and checks contrast
+scripts/swatches.lua        builds the README colour swatches in assets/swatches/
 ```
 
 ## Rules
@@ -56,7 +57,13 @@ scripts/check.lua           loads both themes and checks contrast
 
 1. Edit the colour in `lua/night-light/palette.lua`.
 2. Run the check (below). If a colour fails, make it darker (light theme) or lighter (dark theme) until it passes.
-3. If the colour appears in the README colour tables, update it there too.
+3. If the colour appears in the README colour tables, update it there too, in both the swatch file name and the hex code. Then rebuild the swatches:
+
+   ```sh
+   nvim --clean --headless -l scripts/swatches.lua
+   ```
+
+   It writes a swatch for every colour in the tables and deletes unused ones. It fails if a table colour is not in `palette.lua`.
 
 ## Test your change
 
