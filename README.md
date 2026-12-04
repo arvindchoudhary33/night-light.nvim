@@ -99,8 +99,8 @@ Also for easier reading:
 
 | Role                | Night Light | Night Light Dark | Night Light Ink |
 | ------------------- | ----------- | ---------------- | --------------- |
-| Background          | `#f3e1b4`   | `#161513`        | `#171824`       |
-| Background, raised  | `#e9d5a4`   | `#1f1d1b`        | `#1f2030`       |
+| Background          | `#f5e4ad`   | `#161513`        | `#171824`       |
+| Background, raised  | `#ebd89d`   | `#1f1d1b`        | `#1f2030`       |
 | Text                | `#1a1a1a`   | `#dcd5c6`        | `#e3dccb`       |
 | Comments            | `#57585e`   | `#9e988c`        | `#9092ac`       |
 | Keywords            | `#1f3fbf`   | `#8199f0`        | `#8aa0f0`       |

@@ -3,12 +3,12 @@ local M = {}
 -- Night Light: the default look of amlp33.xyz.
 -- Black and blue ink on beige paper, with the dark terminal sidebar.
 M.light = {
-	bg = "#f3e1b4",
-	bg_soft = "#e9d5a4",
-	bg_cursor = "#e3cd9a",
-	bg_visual = "#cdc4b6",
-	line = "#d6c08e",
-	border = "#ada38d",
+	bg = "#f5e4ad",
+	bg_soft = "#ebd89d",
+	bg_cursor = "#e5d093",
+	bg_visual = "#cec6b0",
+	line = "#d8c387",
+	border = "#aea589",
 
 	fg = "#1a1a1a",
 	muted = "#57585e",
@@ -28,10 +28,10 @@ M.light = {
 	search_fg = "#1a1a1a",
 	search_bg = "#e5c07b",
 
-	diff_add = "#d6cf9c",
-	diff_change = "#ded1b5",
-	diff_text = "#c4bdb6",
-	diff_delete = "#eac79f",
+	diff_add = "#d6cf95",
+	diff_change = "#e0d4af",
+	diff_text = "#c6c0b1",
+	diff_delete = "#eac898",
 
 	sidebar = {
 		bg = "#111213",
@@ -68,7 +68,7 @@ M.light = {
 		blue = "#1f3fbf",
 		magenta = "#723a93",
 		cyan = "#0b5e66",
-		white = "#d6c08e",
+		white = "#d8c387",
 		black_bright = "#57585e",
 		red_bright = "#d4483f",
 		green_bright = "#44862a",
@@ -76,7 +76,7 @@ M.light = {
 		blue_bright = "#2a4a9a",
 		magenta_bright = "#9b62c4",
 		cyan_bright = "#18868e",
-		white_bright = "#e9d5a4",
+		white_bright = "#ebd89d",
 	},
 }
 
