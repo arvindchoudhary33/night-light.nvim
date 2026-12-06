@@ -20,6 +20,8 @@ lua/night-light/
 lua/lualine/themes/         lets lualine find the theme by name
 scripts/check.lua           loads every theme and checks contrast
 scripts/swatches.lua        builds the README colour swatches in assets/swatches/
+scripts/extras.lua          builds the kitty and tmux themes in extras/
+extras/                     kitty and tmux themes, made by scripts/extras.lua (do not edit by hand)
 ```
 
 ## Rules
@@ -64,6 +66,12 @@ scripts/swatches.lua        builds the README colour swatches in assets/swatches
    ```
 
    It writes a swatch for every colour in the tables and deletes unused ones. It fails if a table colour is not in `palette.lua`.
+
+4. Rebuild the kitty and tmux themes so they match:
+
+   ```sh
+   nvim --clean --headless -l scripts/extras.lua
+   ```
 
 ## Test your change
 

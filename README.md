@@ -77,6 +77,28 @@ on_highlights = function(hl, c)
 end
 ```
 
+## Kitty and tmux
+
+The [`extras`](extras) folder has matching themes for both, in all three versions. The commands below use Night Light Dark; swap in `night-light` or `night-light-soft` for the others. If you installed with lazy.nvim, the repo is in `~/.local/share/nvim/lazy/night-light.nvim`.
+
+**Kitty:** copy the theme into kitty's themes folder, then pick it:
+
+```sh
+mkdir -p ~/.config/kitty/themes
+cp extras/kitty/night-light-dark.conf ~/.config/kitty/themes/
+kitten themes "Night Light Dark"
+```
+
+It also shows up in the `kitten themes` list. If you use kitty's automatic light and dark themes, choose it there and save it as your dark theme.
+
+**tmux:** add this line to `~/.tmux.conf`, with the path to your copy of the repo:
+
+```tmux
+source-file ~/path/to/night-light.nvim/extras/tmux/night-light-dark.tmux
+```
+
+The session name on the left turns amber while the prefix key is held.
+
 ## Colours
 
 ### Base
